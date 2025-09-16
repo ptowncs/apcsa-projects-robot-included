@@ -2,7 +2,7 @@ package robot;
 
 import kareltherobot.*;
 
-public class Main implements Directions {
+public class main implements Directions {
 
     public static void main(String[] args) {
 
@@ -12,7 +12,7 @@ public class Main implements Directions {
         // whatever you are coding, then add ClassName.main(args);
         // to run this code
 
-        Diamond.main(args);
+        RoomCleaner.main(args);
 
     }
 }
